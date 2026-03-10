@@ -1,0 +1,6 @@
+# impeccable.style 的 robots.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://impeccable.style/sitemap.xml
